@@ -1,0 +1,30 @@
+-- Unique ID
+id                  INT AUTO_INCREMENT PRIMARY KEY
+-- License Plate (unique)
+license_plate       VARCHAR(10) UNIQUE
+-- Brand
+brand               VARCHAR(50) NOT NULL
+-- Model
+model               VARCHAR(50) NOT NULL
+-- Registration Year
+registration_year   CHAR(4) NOT NULL
+-- Color
+color               VARCHAR(30)
+-- Vehicle Condition
+condition           VARCHAR(20)
+-- Description
+description         TEXT
+-- Mileage
+mileage             INT NOT NULL
+-- Fuel Type
+fuel_type           VARCHAR(10) NOT NULL
+-- Transmission
+transmission        VARCHAR(10) NOT NULL
+-- Number of Doors
+num_doors           TINYINT
+-- Horsepower
+horsepower          SMALLINT
+-- Engine Capacity (cc)
+engine_capacity     MEDIUMINT
+-- Price
+price               DECIMAL(10,2) NOT NULL
